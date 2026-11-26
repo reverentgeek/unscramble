@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"eslint": "^10.15.0",
-		"eslint-config-reverentgeek": "^7.2.2"
+		"eslint-config-reverentgeek": "^7.2.3"
 	},
 	"bin": {
 		"unscramble": "./bin/index.js"
