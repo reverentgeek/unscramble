@@ -14,7 +14,7 @@
 	"author": "David Neal <david@reverentgeek.com> (http://reverentgeek.com)",
 	"license": "MIT",
 	"dependencies": {
-		"yargs": "^18.2.0"
+		"yargs": "^18.2.1"
 	},
 	"devDependencies": {
 		"eslint": "^10.16.0",
